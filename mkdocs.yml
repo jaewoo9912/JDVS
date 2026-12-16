@@ -203,6 +203,9 @@ nav:
           - 고수 (Advanced):
               - soc/mmu/advanced/index.md
       - 시큐어 부트: soc/secure-boot.md
+  - IP:
+      - ip/index.md
+      - Register Slice (reg_slice): ip/register-slice.md
   - School:
       - school/index.md
       - SoC CCTV:
